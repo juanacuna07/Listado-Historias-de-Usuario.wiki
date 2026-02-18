@@ -9,6 +9,6 @@
 |[HU007](HU007)|Realizar Pago | Como usuario quiero pagar en linea o contra entrega segun mi preferencia para completar mi compra. |
 |[HU008](HU008)|Aceptar o Rechazar Pedido | Como comercio quiero aceptar o rechazar pedidos segun mi disponibilidad para gestionar adecuadamente las ordenes. |
 |[HU009](HU009)|Asignar Repartidor | Como sistema quiero asignar un repartidor disponible al pedido confirmado para iniciar el proceso de entrega. |
-|[HU0010](HU0010)|Actualizar Estado del Pedido | Como repartidor quiero actualizar el estado del pedido para indicar en que parte del proceso voy. | 
-|[HU0011](HU0011)|Consultar Estado del Pedido | Como usuario quiero ver el estado de mi pedido en tiempo real para saber en donde esta. |
-|[HU0012](HU0012)|Calificar Servicio | Como usuario quiero calificar el domiciliario y el restaurante para evaluar la calidad del servicio. |
+|[HU010](HU010)|Actualizar Estado del Pedido | Como repartidor quiero actualizar el estado del pedido para indicar en que parte del proceso voy. | 
+|[HU011](HU011)|Consultar Estado del Pedido | Como usuario quiero ver el estado de mi pedido en tiempo real para saber en donde esta. |
+|[HU012](HU012)|Calificar Servicio | Como usuario quiero calificar el domiciliario y el restaurante para evaluar la calidad del servicio. |

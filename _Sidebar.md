@@ -1,4 +1,4 @@
-## StakeHolder
+## Stakeholders
 [Stakeholders](Stakeholders)
 
 ## Listado Historias de Usuario

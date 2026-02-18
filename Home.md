@@ -1,4 +1,4 @@
-Plataforma de Domicilios por Aplicación
+Plataforma de Domicilios por Aplicación QuickGo
 ##Unibagué
 ### El equipo esta compuesto por:
 |Nombre | Código | Correo |
